@@ -1,0 +1,7 @@
+.przycisk {
+  background-color: pink;
+  padding: 15px;
+  margin-right: 10px;
+  display: inline-block;
+  border: 1px solid black;
+}
